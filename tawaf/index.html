@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>جارٍ الفتح… رفيق المعتمر</title><meta name="robots" content="noindex">
+<noscript><meta http-equiv="refresh" content="0; url=../mulhaq/#tawaf"></noscript>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#141210;color:#f4ead2;font:18px/1.7 system-ui,sans-serif;text-align:center;padding:20px}a{color:#d9b45f}</style>
+</head><body><p>جارٍ فتح الموضوع…<br><a id="go" href="../mulhaq/#tawaf">اضغط هنا إن لم يفتح</a></p>
+<script src="../config.js"></script>
+<script>
+(function(){
+  var dest = "../mulhaq/#tawaf";
+  try {
+    var t = TOPICS.filter(function(x){return x.slug === "tawaf";})[0];
+    if (t) {
+      if (t.go === "PLAYLIST") dest = PLAYLIST;
+      else if (t.go && /^https?:\/\//.test(t.go)) dest = t.go;
+      else if (t.go && t.go.charAt(0) === "#") dest = "../mulhaq/" + t.go;
+      else if (t.videos && t.videos[0] && /^https?:\/\//.test(t.videos[0].url)) dest = t.videos[0].url;
+    }
+  } catch (e) {}
+  document.getElementById("go").href = dest;
+  location.replace(dest);
+})();
+</script></body></html>
